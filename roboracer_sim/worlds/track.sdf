@@ -1,0 +1,1888 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<sdf version="1.8">
+  <world name="track">
+    <plugin filename="gz-sim-physics-system" name="gz::sim::systems::Physics" />
+    <plugin filename="gz-sim-user-commands-system" name="gz::sim::systems::UserCommands" />
+    <plugin filename="gz-sim-scene-broadcaster-system" name="gz::sim::systems::SceneBroadcaster" />
+    <plugin filename="gz-sim-sensors-system" name="gz::sim::systems::Sensors">
+      <render_engine>ogre2</render_engine>
+    </plugin>
+    <light type="directional" name="sun">
+      <pose>0 0 10 0 0 0</pose>
+      <diffuse>0.8 0.8 0.8 1</diffuse>
+      <direction>-0.5 0.1 -0.9</direction>
+    </light>
+    <model name="ground_plane">
+      <static>true</static>
+      <link name="ground">
+        <collision name="collision">
+          <geometry>
+            <plane>
+              <normal>0 0 1</normal>
+              <size>20 20</size>
+            </plane>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <plane>
+              <normal>0 0 1</normal>
+              <size>20 20</size>
+            </plane>
+          </geometry>
+          <material>
+            <diffuse>0.32 0.32 0.32 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="yellow_center_line">
+      <static>true</static>
+      <link name="yellow_segment_000">
+        <pose>-3.383685 5.006574 0.0030 0 0 0.537556</pose>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.265599 0.0500 0.0040</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>1 0.85 0 1</ambient>
+            <diffuse>1 0.85 0 1</diffuse>
+            <specular>0.15 0.15 0.05 1</specular>
+          </material>
+        </visual>
+      </link>
+      <link name="yellow_segment_001">
+        <pose>-3.178858 5.121188 0.0030 0 0 0.478811</pose>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.234030 0.0500 0.0040</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>1 0.85 0 1</ambient>
+            <diffuse>1 0.85 0 1</diffuse>
+            <specular>0.15 0.15 0.05 1</specular>
+          </material>
+        </visual>
+      </link>
+      <link name="yellow_segment_002">
+        <pose>-2.920269 5.235297 0.0030 0 0 0.375669</pose>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.361977 0.0500 0.0040</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>1 0.85 0 1</ambient>
+            <diffuse>1 0.85 0 1</diffuse>
+            <specular>0.15 0.15 0.05 1</specular>
+          </material>
+        </visual>
+      </link>
+      <link name="yellow_segment_003">
+        <pose>-2.631865 5.332035 0.0030 0 0 0.254828</pose>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.277505 0.0500 0.0040</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>1 0.85 0 1</ambient>
+            <diffuse>1 0.85 0 1</diffuse>
+            <specular>0.15 0.15 0.05 1</specular>
+          </material>
+        </visual>
+      </link>
+      <link name="yellow_segment_004">
+        <pose>-2.333046 5.388963 0.0030 0 0 0.137893</pose>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.361903 0.0500 0.0040</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>1 0.85 0 1</ambient>
+            <diffuse>1 0.85 0 1</diffuse>
+            <specular>0.15 0.15 0.05 1</specular>
+          </material>
+        </visual>
+      </link>
+      <link name="yellow_segment_005">
+        <pose>-2.057025 5.417681 0.0030 0 0 0.046753</pose>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.223660 0.0500 0.0040</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>1 0.85 0 1</ambient>
+            <diffuse>1 0.85 0 1</diffuse>
+            <specular>0.15 0.15 0.05 1</specular>
+          </material>
+        </visual>
+      </link>
+      <link name="yellow_segment_006">
+        <pose>-1.820696 5.420724 0.0030 0 0 -0.013872</pose>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.279251 0.0500 0.0040</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>1 0.85 0 1</ambient>
+            <diffuse>1 0.85 0 1</diffuse>
+            <specular>0.15 0.15 0.05 1</specular>
+          </material>
+        </visual>
+      </link>
+      <link name="yellow_segment_007">
+        <pose>-1.572797 5.409955 0.0030 0 0 -0.077019</pose>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.247261 0.0500 0.0040</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>1 0.85 0 1</ambient>
+            <diffuse>1 0.85 0 1</diffuse>
+            <specular>0.15 0.15 0.05 1</specular>
+          </material>
+        </visual>
+      </link>
+      <link name="yellow_segment_008">
+        <pose>-1.307093 5.378133 0.0030 0 0 -0.151494</pose>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.318309 0.0500 0.0040</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>1 0.85 0 1</ambient>
+            <diffuse>1 0.85 0 1</diffuse>
+            <specular>0.15 0.15 0.05 1</specular>
+          </material>
+        </visual>
+      </link>
+      <link name="yellow_segment_009">
+        <pose>-1.043668 5.327584 0.0030 0 0 -0.239044</pose>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.248659 0.0500 0.0040</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>1 0.85 0 1</ambient>
+            <diffuse>1 0.85 0 1</diffuse>
+            <specular>0.15 0.15 0.05 1</specular>
+          </material>
+        </visual>
+      </link>
+      <link name="yellow_segment_010">
+        <pose>-0.744615 5.229230 0.0030 0 0 -0.364015</pose>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.412111 0.0500 0.0040</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>1 0.85 0 1</ambient>
+            <diffuse>1 0.85 0 1</diffuse>
+            <specular>0.15 0.15 0.05 1</specular>
+          </material>
+        </visual>
+      </link>
+      <link name="yellow_segment_011">
+        <pose>-0.450462 5.098111 0.0030 0 0 -0.507735</pose>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.263573 0.0500 0.0040</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>1 0.85 0 1</ambient>
+            <diffuse>1 0.85 0 1</diffuse>
+            <specular>0.15 0.15 0.05 1</specular>
+          </material>
+        </visual>
+      </link>
+      <link name="yellow_segment_012">
+        <pose>-0.191911 4.926570 0.0030 0 0 -0.637734</pose>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.388250 0.0500 0.0040</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>1 0.85 0 1</ambient>
+            <diffuse>1 0.85 0 1</diffuse>
+            <specular>0.15 0.15 0.05 1</specular>
+          </material>
+        </visual>
+      </link>
+      <link name="yellow_segment_013">
+        <pose>0.049928 4.725676 0.0030 0 0 -0.773767</pose>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.271950 0.0500 0.0040</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>1 0.85 0 1</ambient>
+            <diffuse>1 0.85 0 1</diffuse>
+            <specular>0.15 0.15 0.05 1</specular>
+          </material>
+        </visual>
+      </link>
+      <link name="yellow_segment_014">
+        <pose>0.269976 4.464397 0.0030 0 0 -0.929048</pose>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.443178 0.0500 0.0040</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>1 0.85 0 1</ambient>
+            <diffuse>1 0.85 0 1</diffuse>
+            <specular>0.15 0.15 0.05 1</specular>
+          </material>
+        </visual>
+      </link>
+      <link name="yellow_segment_015">
+        <pose>0.498015 4.041645 0.0030 0 0 -1.192408</pose>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.555766 0.0500 0.0040</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>1 0.85 0 1</ambient>
+            <diffuse>1 0.85 0 1</diffuse>
+            <specular>0.15 0.15 0.05 1</specular>
+          </material>
+        </visual>
+      </link>
+      <link name="yellow_segment_016">
+        <pose>0.618446 3.651517 0.0030 0 0 -1.423916</pose>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.295766 0.0500 0.0040</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>1 0.85 0 1</ambient>
+            <diffuse>1 0.85 0 1</diffuse>
+            <specular>0.15 0.15 0.05 1</specular>
+          </material>
+        </visual>
+      </link>
+      <link name="yellow_segment_017">
+        <pose>0.628369 3.291265 0.0030 0 0 -1.618744</pose>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.458271 0.0500 0.0040</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>1 0.85 0 1</ambient>
+            <diffuse>1 0.85 0 1</diffuse>
+            <specular>0.15 0.15 0.05 1</specular>
+          </material>
+        </visual>
+      </link>
+      <link name="yellow_segment_018">
+        <pose>0.573870 2.891034 0.0030 0 0 -1.811371</pose>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.383307 0.0500 0.0040</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>1 0.85 0 1</ambient>
+            <diffuse>1 0.85 0 1</diffuse>
+            <specular>0.15 0.15 0.05 1</specular>
+          </material>
+        </visual>
+      </link>
+      <link name="yellow_segment_019">
+        <pose>0.483555 2.594378 0.0030 0 0 -1.946289</pose>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.268256 0.0500 0.0040</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>1 0.85 0 1</ambient>
+            <diffuse>1 0.85 0 1</diffuse>
+            <specular>0.15 0.15 0.05 1</specular>
+          </material>
+        </visual>
+      </link>
+      <link name="yellow_segment_020">
+        <pose>0.340906 2.308161 0.0030 0 0 -2.089834</pose>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.402913 0.0500 0.0040</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>1 0.85 0 1</ambient>
+            <diffuse>1 0.85 0 1</diffuse>
+            <specular>0.15 0.15 0.05 1</specular>
+          </material>
+        </visual>
+      </link>
+      <link name="yellow_segment_021">
+        <pose>0.169265 2.039569 0.0030 0 0 -2.216172</pose>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.265804 0.0500 0.0040</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>1 0.85 0 1</ambient>
+            <diffuse>1 0.85 0 1</diffuse>
+            <specular>0.15 0.15 0.05 1</specular>
+          </material>
+        </visual>
+      </link>
+      <link name="yellow_segment_022">
+        <pose>0.001738 1.836463 0.0030 0 0 -2.300733</pose>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.291232 0.0500 0.0040</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>1 0.85 0 1</ambient>
+            <diffuse>1 0.85 0 1</diffuse>
+            <specular>0.15 0.15 0.05 1</specular>
+          </material>
+        </visual>
+      </link>
+      <link name="yellow_segment_023">
+        <pose>-0.151023 1.670447 0.0030 0 0 -2.336574</pose>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.190045 0.0500 0.0040</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>1 0.85 0 1</ambient>
+            <diffuse>1 0.85 0 1</diffuse>
+            <specular>0.15 0.15 0.05 1</specular>
+          </material>
+        </visual>
+      </link>
+      <link name="yellow_segment_024">
+        <pose>-0.268791 1.546897 0.0030 0 0 -2.327690</pose>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.181331 0.0500 0.0040</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>1 0.85 0 1</ambient>
+            <diffuse>1 0.85 0 1</diffuse>
+            <specular>0.15 0.15 0.05 1</specular>
+          </material>
+        </visual>
+      </link>
+      <link name="yellow_segment_025">
+        <pose>-0.379602 1.428270 0.0030 0 0 -2.316306</pose>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.173337 0.0500 0.0040</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>1 0.85 0 1</ambient>
+            <diffuse>1 0.85 0 1</diffuse>
+            <specular>0.15 0.15 0.05 1</specular>
+          </material>
+        </visual>
+      </link>
+      <link name="yellow_segment_026">
+        <pose>-0.487978 1.308901 0.0030 0 0 -2.299911</pose>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.179129 0.0500 0.0040</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>1 0.85 0 1</ambient>
+            <diffuse>1 0.85 0 1</diffuse>
+            <specular>0.15 0.15 0.05 1</specular>
+          </material>
+        </visual>
+      </link>
+      <link name="yellow_segment_027">
+        <pose>-0.600066 1.181342 0.0030 0 0 -2.284079</pose>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.190499 0.0500 0.0040</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>1 0.85 0 1</ambient>
+            <diffuse>1 0.85 0 1</diffuse>
+            <specular>0.15 0.15 0.05 1</specular>
+          </material>
+        </visual>
+      </link>
+      <link name="yellow_segment_028">
+        <pose>-0.700064 1.063958 0.0030 0 0 -2.266220</pose>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.147918 0.0500 0.0040</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>1 0.85 0 1</ambient>
+            <diffuse>1 0.85 0 1</diffuse>
+            <specular>0.15 0.15 0.05 1</specular>
+          </material>
+        </visual>
+      </link>
+      <link name="yellow_segment_029">
+        <pose>-0.786372 0.959741 0.0030 0 0 -2.258860</pose>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.152715 0.0500 0.0040</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>1 0.85 0 1</ambient>
+            <diffuse>1 0.85 0 1</diffuse>
+            <specular>0.15 0.15 0.05 1</specular>
+          </material>
+        </visual>
+      </link>
+      <link name="yellow_segment_030">
+        <pose>-0.857550 0.871225 0.0030 0 0 -2.231398</pose>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.104473 0.0500 0.0040</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>1 0.85 0 1</ambient>
+            <diffuse>1 0.85 0 1</diffuse>
+            <specular>0.15 0.15 0.05 1</specular>
+          </material>
+        </visual>
+      </link>
+      <link name="yellow_segment_031">
+        <pose>-0.910500 0.799075 0.0030 0 0 -2.176447</pose>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.104584 0.0500 0.0040</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>1 0.85 0 1</ambient>
+            <diffuse>1 0.85 0 1</diffuse>
+            <specular>0.15 0.15 0.05 1</specular>
+          </material>
+        </visual>
+      </link>
+      <link name="yellow_segment_032">
+        <pose>-0.959100 0.724025 0.0030 0 0 -2.114384</pose>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.104325 0.0500 0.0040</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>1 0.85 0 1</ambient>
+            <diffuse>1 0.85 0 1</diffuse>
+            <specular>0.15 0.15 0.05 1</specular>
+          </material>
+        </visual>
+      </link>
+      <link name="yellow_segment_033">
+        <pose>-1.001925 0.645700 0.0030 0 0 -2.027939</pose>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.104378 0.0500 0.0040</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>1 0.85 0 1</ambient>
+            <diffuse>1 0.85 0 1</diffuse>
+            <specular>0.15 0.15 0.05 1</specular>
+          </material>
+        </visual>
+      </link>
+      <link name="yellow_segment_034">
+        <pose>-1.037875 0.563950 0.0030 0 0 -1.942267</pose>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.104397 0.0500 0.0040</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>1 0.85 0 1</ambient>
+            <diffuse>1 0.85 0 1</diffuse>
+            <specular>0.15 0.15 0.05 1</specular>
+          </material>
+        </visual>
+      </link>
+      <link name="yellow_segment_035">
+        <pose>-1.067050 0.479500 0.0030 0 0 -1.864609</pose>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.104432 0.0500 0.0040</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>1 0.85 0 1</ambient>
+            <diffuse>1 0.85 0 1</diffuse>
+            <specular>0.15 0.15 0.05 1</specular>
+          </material>
+        </visual>
+      </link>
+      <link name="yellow_segment_036">
+        <pose>-1.088575 0.392900 0.0030 0 0 -1.764127</pose>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.104263 0.0500 0.0040</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>1 0.85 0 1</ambient>
+            <diffuse>1 0.85 0 1</diffuse>
+            <specular>0.15 0.15 0.05 1</specular>
+          </material>
+        </visual>
+      </link>
+      <link name="yellow_segment_037">
+        <pose>-1.101650 0.304600 0.0030 0 0 -1.671577</pose>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.104454 0.0500 0.0040</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>1 0.85 0 1</ambient>
+            <diffuse>1 0.85 0 1</diffuse>
+            <specular>0.15 0.15 0.05 1</specular>
+          </material>
+        </visual>
+      </link>
+      <link name="yellow_segment_038">
+        <pose>-1.103695 0.200974 0.0030 0 0 -1.529299</pose>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.133353 0.0500 0.0040</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>1 0.85 0 1</ambient>
+            <diffuse>1 0.85 0 1</diffuse>
+            <specular>0.15 0.15 0.05 1</specular>
+          </material>
+        </visual>
+      </link>
+      <link name="yellow_segment_039">
+        <pose>-1.092320 0.078224 0.0030 0 0 -1.431506</pose>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.143493 0.0500 0.0040</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>1 0.85 0 1</ambient>
+            <diffuse>1 0.85 0 1</diffuse>
+            <specular>0.15 0.15 0.05 1</specular>
+          </material>
+        </visual>
+      </link>
+      <link name="yellow_segment_040">
+        <pose>-1.071525 -0.028400 0.0030 0 0 -1.301349</pose>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.104219 0.0500 0.0040</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>1 0.85 0 1</ambient>
+            <diffuse>1 0.85 0 1</diffuse>
+            <specular>0.15 0.15 0.05 1</specular>
+          </material>
+        </visual>
+      </link>
+      <link name="yellow_segment_041">
+        <pose>-1.043375 -0.113075 0.0030 0 0 -1.198487</pose>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.104480 0.0500 0.0040</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>1 0.85 0 1</ambient>
+            <diffuse>1 0.85 0 1</diffuse>
+            <specular>0.15 0.15 0.05 1</specular>
+          </material>
+        </visual>
+      </link>
+      <link name="yellow_segment_042">
+        <pose>-1.008225 -0.195325 0.0030 0 0 -1.135384</pose>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.104501 0.0500 0.0040</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>1 0.85 0 1</ambient>
+            <diffuse>1 0.85 0 1</diffuse>
+            <specular>0.15 0.15 0.05 1</specular>
+          </material>
+        </visual>
+      </link>
+      <link name="yellow_segment_043">
+        <pose>-0.967250 -0.274725 0.0030 0 0 -1.053316</pose>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.104349 0.0500 0.0040</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>1 0.85 0 1</ambient>
+            <diffuse>1 0.85 0 1</diffuse>
+            <specular>0.15 0.15 0.05 1</specular>
+          </material>
+        </visual>
+      </link>
+      <link name="yellow_segment_044">
+        <pose>-0.920000 -0.350525 0.0030 0 0 -0.973490</pose>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.104435 0.0500 0.0040</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>1 0.85 0 1</ambient>
+            <diffuse>1 0.85 0 1</diffuse>
+            <specular>0.15 0.15 0.05 1</specular>
+          </material>
+        </visual>
+      </link>
+      <link name="yellow_segment_045">
+        <pose>-0.867675 -0.423100 0.0030 0 0 -0.918810</pose>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.104573 0.0500 0.0040</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>1 0.85 0 1</ambient>
+            <diffuse>1 0.85 0 1</diffuse>
+            <specular>0.15 0.15 0.05 1</specular>
+          </material>
+        </visual>
+      </link>
+      <link name="yellow_segment_046">
+        <pose>-0.811750 -0.493025 0.0030 0 0 -0.873556</pose>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.104549 0.0500 0.0040</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>1 0.85 0 1</ambient>
+            <diffuse>1 0.85 0 1</diffuse>
+            <specular>0.15 0.15 0.05 1</specular>
+          </material>
+        </visual>
+      </link>
+      <link name="yellow_segment_047">
+        <pose>-0.731690 -0.588042 0.0030 0 0 -0.868968</pose>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.173950 0.0500 0.0040</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>1 0.85 0 1</ambient>
+            <diffuse>1 0.85 0 1</diffuse>
+            <specular>0.15 0.15 0.05 1</specular>
+          </material>
+        </visual>
+      </link>
+      <link name="yellow_segment_048">
+        <pose>-0.605558 -0.744589 0.0030 0 0 -0.908015</pose>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.258197 0.0500 0.0040</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>1 0.85 0 1</ambient>
+            <diffuse>1 0.85 0 1</diffuse>
+            <specular>0.15 0.15 0.05 1</specular>
+          </material>
+        </visual>
+      </link>
+      <link name="yellow_segment_049">
+        <pose>-0.457926 -0.943542 0.0030 0 0 -0.955909</pose>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.267436 0.0500 0.0040</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>1 0.85 0 1</ambient>
+            <diffuse>1 0.85 0 1</diffuse>
+            <specular>0.15 0.15 0.05 1</specular>
+          </material>
+        </visual>
+      </link>
+      <link name="yellow_segment_050">
+        <pose>-0.317178 -1.159313 0.0030 0 0 -1.028191</pose>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.278138 0.0500 0.0040</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>1 0.85 0 1</ambient>
+            <diffuse>1 0.85 0 1</diffuse>
+            <specular>0.15 0.15 0.05 1</specular>
+          </material>
+        </visual>
+      </link>
+      <link name="yellow_segment_051">
+        <pose>-0.201520 -1.363522 0.0030 0 0 -1.090249</pose>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.221458 0.0500 0.0040</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>1 0.85 0 1</ambient>
+            <diffuse>1 0.85 0 1</diffuse>
+            <specular>0.15 0.15 0.05 1</specular>
+          </material>
+        </visual>
+      </link>
+      <link name="yellow_segment_052">
+        <pose>-0.100220 -1.573204 0.0030 0 0 -1.145020</pose>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.274455 0.0500 0.0040</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>1 0.85 0 1</ambient>
+            <diffuse>1 0.85 0 1</diffuse>
+            <specular>0.15 0.15 0.05 1</specular>
+          </material>
+        </visual>
+      </link>
+      <link name="yellow_segment_053">
+        <pose>0.001294 -1.822003 0.0030 0 0 -1.219169</pose>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.293337 0.0500 0.0040</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>1 0.85 0 1</ambient>
+            <diffuse>1 0.85 0 1</diffuse>
+            <specular>0.15 0.15 0.05 1</specular>
+          </material>
+        </visual>
+      </link>
+      <link name="yellow_segment_054">
+        <pose>0.082469 -2.089899 0.0030 0 0 -1.333159</pose>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.297423 0.0500 0.0040</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>1 0.85 0 1</ambient>
+            <diffuse>1 0.85 0 1</diffuse>
+            <specular>0.15 0.15 0.05 1</specular>
+          </material>
+        </visual>
+      </link>
+      <link name="yellow_segment_055">
+        <pose>0.134050 -2.444356 0.0030 0 0 -1.486571</pose>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.450972 0.0500 0.0040</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>1 0.85 0 1</ambient>
+            <diffuse>1 0.85 0 1</diffuse>
+            <specular>0.15 0.15 0.05 1</specular>
+          </material>
+        </visual>
+      </link>
+      <link name="yellow_segment_056">
+        <pose>0.142312 -2.788102 0.0030 0 0 -1.650260</pose>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.268867 0.0500 0.0040</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>1 0.85 0 1</ambient>
+            <diffuse>1 0.85 0 1</diffuse>
+            <specular>0.15 0.15 0.05 1</specular>
+          </material>
+        </visual>
+      </link>
+      <link name="yellow_segment_057">
+        <pose>0.092042 -3.095909 0.0030 0 0 -1.788999</pose>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.386354 0.0500 0.0040</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>1 0.85 0 1</ambient>
+            <diffuse>1 0.85 0 1</diffuse>
+            <specular>0.15 0.15 0.05 1</specular>
+          </material>
+        </visual>
+      </link>
+      <link name="yellow_segment_058">
+        <pose>-0.015953 -3.446388 0.0030 0 0 -1.951907</pose>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.379566 0.0500 0.0040</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>1 0.85 0 1</ambient>
+            <diffuse>1 0.85 0 1</diffuse>
+            <specular>0.15 0.15 0.05 1</specular>
+          </material>
+        </visual>
+      </link>
+      <link name="yellow_segment_059">
+        <pose>-0.148135 -3.729554 0.0030 0 0 -2.085042</pose>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.276780 0.0500 0.0040</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>1 0.85 0 1</ambient>
+            <diffuse>1 0.85 0 1</diffuse>
+            <specular>0.15 0.15 0.05 1</specular>
+          </material>
+        </visual>
+      </link>
+      <link name="yellow_segment_060">
+        <pose>-0.320485 -3.987069 0.0030 0 0 -2.215644</pose>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.374249 0.0500 0.0040</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>1 0.85 0 1</ambient>
+            <diffuse>1 0.85 0 1</diffuse>
+            <specular>0.15 0.15 0.05 1</specular>
+          </material>
+        </visual>
+      </link>
+      <link name="yellow_segment_061">
+        <pose>-0.516974 -4.223996 0.0030 0 0 -2.329523</pose>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.272326 0.0500 0.0040</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>1 0.85 0 1</ambient>
+            <diffuse>1 0.85 0 1</diffuse>
+            <specular>0.15 0.15 0.05 1</specular>
+          </material>
+        </visual>
+      </link>
+      <link name="yellow_segment_062">
+        <pose>-0.714401 -4.412179 0.0030 0 0 -2.425283</pose>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.303789 0.0500 0.0040</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>1 0.85 0 1</ambient>
+            <diffuse>1 0.85 0 1</diffuse>
+            <specular>0.15 0.15 0.05 1</specular>
+          </material>
+        </visual>
+      </link>
+      <link name="yellow_segment_063">
+        <pose>-0.925309 -4.581958 0.0030 0 0 -2.507775</pose>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.268177 0.0500 0.0040</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>1 0.85 0 1</ambient>
+            <diffuse>1 0.85 0 1</diffuse>
+            <specular>0.15 0.15 0.05 1</specular>
+          </material>
+        </visual>
+      </link>
+      <link name="yellow_segment_064">
+        <pose>-1.177297 -4.741960 0.0030 0 0 -2.625838</pose>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.359828 0.0500 0.0040</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>1 0.85 0 1</ambient>
+            <diffuse>1 0.85 0 1</diffuse>
+            <specular>0.15 0.15 0.05 1</specular>
+          </material>
+        </visual>
+      </link>
+      <link name="yellow_segment_065">
+        <pose>-1.422947 -4.868409 0.0030 0 0 -2.733018</pose>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.223487 0.0500 0.0040</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>1 0.85 0 1</ambient>
+            <diffuse>1 0.85 0 1</diffuse>
+            <specular>0.15 0.15 0.05 1</specular>
+          </material>
+        </visual>
+      </link>
+      <link name="yellow_segment_066">
+        <pose>-1.731630 -4.966380 0.0030 0 0 -2.882088</pose>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.455799 0.0500 0.0040</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>1 0.85 0 1</ambient>
+            <diffuse>1 0.85 0 1</diffuse>
+            <specular>0.15 0.15 0.05 1</specular>
+          </material>
+        </visual>
+      </link>
+      <link name="yellow_segment_067">
+        <pose>-2.119670 -5.039781 0.0030 0 0 -3.045636</pose>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.366659 0.0500 0.0040</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>1 0.85 0 1</ambient>
+            <diffuse>1 0.85 0 1</diffuse>
+            <specular>0.15 0.15 0.05 1</specular>
+          </material>
+        </visual>
+      </link>
+      <link name="yellow_segment_068">
+        <pose>-2.419042 -5.053797 0.0030 0 0 3.118836</pose>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.263768 0.0500 0.0040</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>1 0.85 0 1</ambient>
+            <diffuse>1 0.85 0 1</diffuse>
+            <specular>0.15 0.15 0.05 1</specular>
+          </material>
+        </visual>
+      </link>
+      <link name="yellow_segment_069">
+        <pose>-2.689703 -5.034472 0.0030 0 0 3.029331</pose>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.309471 0.0500 0.0040</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>1 0.85 0 1</ambient>
+            <diffuse>1 0.85 0 1</diffuse>
+            <specular>0.15 0.15 0.05 1</specular>
+          </material>
+        </visual>
+      </link>
+      <link name="yellow_segment_070">
+        <pose>-2.969943 -4.986909 0.0030 0 0 2.913645</pose>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.289977 0.0500 0.0040</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>1 0.85 0 1</ambient>
+            <diffuse>1 0.85 0 1</diffuse>
+            <specular>0.15 0.15 0.05 1</specular>
+          </material>
+        </visual>
+      </link>
+      <link name="yellow_segment_071">
+        <pose>-3.304959 -4.877229 0.0030 0 0 2.768927</pose>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.446807 0.0500 0.0040</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>1 0.85 0 1</ambient>
+            <diffuse>1 0.85 0 1</diffuse>
+            <specular>0.15 0.15 0.05 1</specular>
+          </material>
+        </visual>
+      </link>
+      <link name="yellow_segment_072">
+        <pose>-3.597845 -4.746944 0.0030 0 0 2.628907</pose>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.225694 0.0500 0.0040</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>1 0.85 0 1</ambient>
+            <diffuse>1 0.85 0 1</diffuse>
+            <specular>0.15 0.15 0.05 1</specular>
+          </material>
+        </visual>
+      </link>
+      <link name="yellow_segment_073">
+        <pose>-3.849062 -4.576357 0.0030 0 0 2.500700</pose>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.412758 0.0500 0.0040</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>1 0.85 0 1</ambient>
+            <diffuse>1 0.85 0 1</diffuse>
+            <specular>0.15 0.15 0.05 1</specular>
+          </material>
+        </visual>
+      </link>
+      <link name="yellow_segment_074">
+        <pose>-4.084880 -4.384339 0.0030 0 0 2.378255</pose>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.226490 0.0500 0.0040</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>1 0.85 0 1</ambient>
+            <diffuse>1 0.85 0 1</diffuse>
+            <specular>0.15 0.15 0.05 1</specular>
+          </material>
+        </visual>
+      </link>
+      <link name="yellow_segment_075">
+        <pose>-4.276662 -4.174399 0.0030 0 0 2.271323</pose>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.372971 0.0500 0.0040</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>1 0.85 0 1</ambient>
+            <diffuse>1 0.85 0 1</diffuse>
+            <specular>0.15 0.15 0.05 1</specular>
+          </material>
+        </visual>
+      </link>
+      <link name="yellow_segment_076">
+        <pose>-4.463812 -3.928442 0.0030 0 0 2.152581</pose>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.276220 0.0500 0.0040</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>1 0.85 0 1</ambient>
+            <diffuse>1 0.85 0 1</diffuse>
+            <specular>0.15 0.15 0.05 1</specular>
+          </material>
+        </visual>
+      </link>
+      <link name="yellow_segment_077">
+        <pose>-4.613498 -3.659255 0.0030 0 0 2.023799</pose>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.371040 0.0500 0.0040</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>1 0.85 0 1</ambient>
+            <diffuse>1 0.85 0 1</diffuse>
+            <specular>0.15 0.15 0.05 1</specular>
+          </material>
+        </visual>
+      </link>
+      <link name="yellow_segment_078">
+        <pose>-4.737576 -3.368285 0.0030 0 0 1.909837</pose>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.292614 0.0500 0.0040</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>1 0.85 0 1</ambient>
+            <diffuse>1 0.85 0 1</diffuse>
+            <specular>0.15 0.15 0.05 1</specular>
+          </material>
+        </visual>
+      </link>
+      <link name="yellow_segment_079">
+        <pose>-4.815208 -3.102735 0.0030 0 0 1.800384</pose>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.291546 0.0500 0.0040</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>1 0.85 0 1</ambient>
+            <diffuse>1 0.85 0 1</diffuse>
+            <specular>0.15 0.15 0.05 1</specular>
+          </material>
+        </visual>
+      </link>
+      <link name="yellow_segment_080">
+        <pose>-4.867066 -2.838223 0.0030 0 0 1.726533</pose>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.277917 0.0500 0.0040</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>1 0.85 0 1</ambient>
+            <diffuse>1 0.85 0 1</diffuse>
+            <specular>0.15 0.15 0.05 1</specular>
+          </material>
+        </visual>
+      </link>
+      <link name="yellow_segment_081">
+        <pose>-4.895897 -2.574234 0.0030 0 0 1.633645</pose>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.283774 0.0500 0.0040</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>1 0.85 0 1</ambient>
+            <diffuse>1 0.85 0 1</diffuse>
+            <specular>0.15 0.15 0.05 1</specular>
+          </material>
+        </visual>
+      </link>
+      <link name="yellow_segment_082">
+        <pose>-4.898669 -2.265915 0.0030 0 0 1.538268</pose>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.363578 0.0500 0.0040</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>1 0.85 0 1</ambient>
+            <diffuse>1 0.85 0 1</diffuse>
+            <specular>0.15 0.15 0.05 1</specular>
+          </material>
+        </visual>
+      </link>
+      <link name="yellow_segment_083">
+        <pose>-4.879191 -1.990210 0.0030 0 0 1.435577</pose>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.219887 0.0500 0.0040</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>1 0.85 0 1</ambient>
+            <diffuse>1 0.85 0 1</diffuse>
+            <specular>0.15 0.15 0.05 1</specular>
+          </material>
+        </visual>
+      </link>
+      <link name="yellow_segment_084">
+        <pose>-4.829541 -1.727094 0.0030 0 0 1.352563</pose>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.346067 0.0500 0.0040</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>1 0.85 0 1</ambient>
+            <diffuse>1 0.85 0 1</diffuse>
+            <specular>0.15 0.15 0.05 1</specular>
+          </material>
+        </visual>
+      </link>
+      <link name="yellow_segment_085">
+        <pose>-4.763701 -1.469708 0.0030 0 0 1.267242</pose>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.215735 0.0500 0.0040</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>1 0.85 0 1</ambient>
+            <diffuse>1 0.85 0 1</diffuse>
+            <specular>0.15 0.15 0.05 1</specular>
+          </material>
+        </visual>
+      </link>
+      <link name="yellow_segment_086">
+        <pose>-4.693145 -1.261093 0.0030 0 0 1.225758</pose>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.254807 0.0500 0.0040</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>1 0.85 0 1</ambient>
+            <diffuse>1 0.85 0 1</diffuse>
+            <specular>0.15 0.15 0.05 1</specular>
+          </material>
+        </visual>
+      </link>
+      <link name="yellow_segment_087">
+        <pose>-4.614954 -1.055160 0.0030 0 0 1.186621</pose>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.215831 0.0500 0.0040</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>1 0.85 0 1</ambient>
+            <diffuse>1 0.85 0 1</diffuse>
+            <specular>0.15 0.15 0.05 1</specular>
+          </material>
+        </visual>
+      </link>
+      <link name="yellow_segment_088">
+        <pose>-4.524050 -0.845658 0.0030 0 0 1.141628</pose>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.271032 0.0500 0.0040</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>1 0.85 0 1</ambient>
+            <diffuse>1 0.85 0 1</diffuse>
+            <specular>0.15 0.15 0.05 1</specular>
+          </material>
+        </visual>
+      </link>
+      <link name="yellow_segment_089">
+        <pose>-4.423366 -0.638734 0.0030 0 0 1.088281</pose>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.219367 0.0500 0.0040</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>1 0.85 0 1</ambient>
+            <diffuse>1 0.85 0 1</diffuse>
+            <specular>0.15 0.15 0.05 1</specular>
+          </material>
+        </visual>
+      </link>
+      <link name="yellow_segment_090">
+        <pose>-4.318741 -0.447045 0.0030 0 0 1.056141</pose>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.247454 0.0500 0.0040</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>1 0.85 0 1</ambient>
+            <diffuse>1 0.85 0 1</diffuse>
+            <specular>0.15 0.15 0.05 1</specular>
+          </material>
+        </visual>
+      </link>
+      <link name="yellow_segment_091">
+        <pose>-4.221165 -0.279312 0.0030 0 0 1.025663</pose>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.170690 0.0500 0.0040</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>1 0.85 0 1</ambient>
+            <diffuse>1 0.85 0 1</diffuse>
+            <specular>0.15 0.15 0.05 1</specular>
+          </material>
+        </visual>
+      </link>
+      <link name="yellow_segment_092">
+        <pose>-4.143018 -0.146513 0.0030 0 0 1.052426</pose>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.167511 0.0500 0.0040</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>1 0.85 0 1</ambient>
+            <diffuse>1 0.85 0 1</diffuse>
+            <specular>0.15 0.15 0.05 1</specular>
+          </material>
+        </visual>
+      </link>
+      <link name="yellow_segment_093">
+        <pose>-4.078143 -0.028988 0.0030 0 0 1.084797</pose>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.131008 0.0500 0.0040</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>1 0.85 0 1</ambient>
+            <diffuse>1 0.85 0 1</diffuse>
+            <specular>0.15 0.15 0.05 1</specular>
+          </material>
+        </visual>
+      </link>
+      <link name="yellow_segment_094">
+        <pose>-4.032800 0.063100 0.0030 0 0 1.150187</pose>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.104391 0.0500 0.0040</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>1 0.85 0 1</ambient>
+            <diffuse>1 0.85 0 1</diffuse>
+            <specular>0.15 0.15 0.05 1</specular>
+          </material>
+        </visual>
+      </link>
+      <link name="yellow_segment_095">
+        <pose>-4.000000 0.146125 0.0030 0 0 1.238956</pose>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.104323 0.0500 0.0040</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>1 0.85 0 1</ambient>
+            <diffuse>1 0.85 0 1</diffuse>
+            <specular>0.15 0.15 0.05 1</specular>
+          </material>
+        </visual>
+      </link>
+      <link name="yellow_segment_096">
+        <pose>-3.974325 0.231700 0.0030 0 0 1.319586</pose>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.104510 0.0500 0.0040</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>1 0.85 0 1</ambient>
+            <diffuse>1 0.85 0 1</diffuse>
+            <specular>0.15 0.15 0.05 1</specular>
+          </material>
+        </visual>
+      </link>
+      <link name="yellow_segment_097">
+        <pose>-3.954825 0.319000 0.0030 0 0 1.382496</pose>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.104482 0.0500 0.0040</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>1 0.85 0 1</ambient>
+            <diffuse>1 0.85 0 1</diffuse>
+            <specular>0.15 0.15 0.05 1</specular>
+          </material>
+        </visual>
+      </link>
+      <link name="yellow_segment_098">
+        <pose>-3.941375 0.407375 0.0030 0 0 1.457052</pose>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.104428 0.0500 0.0040</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>1 0.85 0 1</ambient>
+            <diffuse>1 0.85 0 1</diffuse>
+            <specular>0.15 0.15 0.05 1</specular>
+          </material>
+        </visual>
+      </link>
+      <link name="yellow_segment_099">
+        <pose>-3.934500 0.496475 0.0030 0 0 1.530527</pose>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.104422 0.0500 0.0040</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>1 0.85 0 1</ambient>
+            <diffuse>1 0.85 0 1</diffuse>
+            <specular>0.15 0.15 0.05 1</specular>
+          </material>
+        </visual>
+      </link>
+      <link name="yellow_segment_100">
+        <pose>-3.938167 0.622163 0.0030 0 0 1.638183</pose>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.177394 0.0500 0.0040</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>1 0.85 0 1</ambient>
+            <diffuse>1 0.85 0 1</diffuse>
+            <specular>0.15 0.15 0.05 1</specular>
+          </material>
+        </visual>
+      </link>
+      <link name="yellow_segment_101">
+        <pose>-3.950567 0.749738 0.0030 0 0 1.718598</pose>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.109151 0.0500 0.0040</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>1 0.85 0 1</ambient>
+            <diffuse>1 0.85 0 1</diffuse>
+            <specular>0.15 0.15 0.05 1</specular>
+          </material>
+        </visual>
+      </link>
+      <link name="yellow_segment_102">
+        <pose>-3.968775 0.839525 0.0030 0 0 1.825955</pose>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.104343 0.0500 0.0040</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>1 0.85 0 1</ambient>
+            <diffuse>1 0.85 0 1</diffuse>
+            <specular>0.15 0.15 0.05 1</specular>
+          </material>
+        </visual>
+      </link>
+      <link name="yellow_segment_103">
+        <pose>-3.995275 0.924850 0.0030 0 0 1.917802</pose>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.104537 0.0500 0.0040</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>1 0.85 0 1</ambient>
+            <diffuse>1 0.85 0 1</diffuse>
+            <specular>0.15 0.15 0.05 1</specular>
+          </material>
+        </visual>
+      </link>
+      <link name="yellow_segment_104">
+        <pose>-4.028000 1.008125 0.0030 0 0 1.972680</pose>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.104479 0.0500 0.0040</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>1 0.85 0 1</ambient>
+            <diffuse>1 0.85 0 1</diffuse>
+            <specular>0.15 0.15 0.05 1</specular>
+          </material>
+        </visual>
+      </link>
+      <link name="yellow_segment_105">
+        <pose>-4.065900 1.089100 0.0030 0 0 2.044444</pose>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.104447 0.0500 0.0040</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>1 0.85 0 1</ambient>
+            <diffuse>1 0.85 0 1</diffuse>
+            <specular>0.15 0.15 0.05 1</specular>
+          </material>
+        </visual>
+      </link>
+      <link name="yellow_segment_106">
+        <pose>-4.109750 1.166950 0.0030 0 0 2.123111</pose>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.104391 0.0500 0.0040</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>1 0.85 0 1</ambient>
+            <diffuse>1 0.85 0 1</diffuse>
+            <specular>0.15 0.15 0.05 1</specular>
+          </material>
+        </visual>
+      </link>
+      <link name="yellow_segment_107">
+        <pose>-4.165352 1.249757 0.0030 0 0 2.193751</pose>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.125217 0.0500 0.0040</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>1 0.85 0 1</ambient>
+            <diffuse>1 0.85 0 1</diffuse>
+            <specular>0.15 0.15 0.05 1</specular>
+          </material>
+        </visual>
+      </link>
+      <link name="yellow_segment_108">
+        <pose>-4.245552 1.357607 0.0030 0 0 2.221639</pose>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.173610 0.0500 0.0040</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>1 0.85 0 1</ambient>
+            <diffuse>1 0.85 0 1</diffuse>
+            <specular>0.15 0.15 0.05 1</specular>
+          </material>
+        </visual>
+      </link>
+      <link name="yellow_segment_109">
+        <pose>-4.358957 1.506095 0.0030 0 0 2.224052</pose>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.230071 0.0500 0.0040</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>1 0.85 0 1</ambient>
+            <diffuse>1 0.85 0 1</diffuse>
+            <specular>0.15 0.15 0.05 1</specular>
+          </material>
+        </visual>
+      </link>
+      <link name="yellow_segment_110">
+        <pose>-4.497919 1.702052 0.0030 0 0 2.158147</pose>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.280643 0.0500 0.0040</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>1 0.85 0 1</ambient>
+            <diffuse>1 0.85 0 1</diffuse>
+            <specular>0.15 0.15 0.05 1</specular>
+          </material>
+        </visual>
+      </link>
+      <link name="yellow_segment_111">
+        <pose>-4.655681 1.977126 0.0030 0 0 2.043653</pose>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.384576 0.0500 0.0040</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>1 0.85 0 1</ambient>
+            <diffuse>1 0.85 0 1</diffuse>
+            <specular>0.15 0.15 0.05 1</specular>
+          </material>
+        </visual>
+      </link>
+      <link name="yellow_segment_112">
+        <pose>-4.782364 2.261117 0.0030 0 0 1.912730</pose>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.268644 0.0500 0.0040</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>1 0.85 0 1</ambient>
+            <diffuse>1 0.85 0 1</diffuse>
+            <specular>0.15 0.15 0.05 1</specular>
+          </material>
+        </visual>
+      </link>
+      <link name="yellow_segment_113">
+        <pose>-4.861974 2.556641 0.0030 0 0 1.778421</pose>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.374815 0.0500 0.0040</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>1 0.85 0 1</ambient>
+            <diffuse>1 0.85 0 1</diffuse>
+            <specular>0.15 0.15 0.05 1</specular>
+          </material>
+        </visual>
+      </link>
+      <link name="yellow_segment_114">
+        <pose>-4.907812 2.873321 0.0030 0 0 1.632949</pose>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.296817 0.0500 0.0040</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>1 0.85 0 1</ambient>
+            <diffuse>1 0.85 0 1</diffuse>
+            <specular>0.15 0.15 0.05 1</specular>
+          </material>
+        </visual>
+      </link>
+      <link name="yellow_segment_115">
+        <pose>-4.882553 3.245387 0.0030 0 0 1.424879</pose>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.482830 0.0500 0.0040</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>1 0.85 0 1</ambient>
+            <diffuse>1 0.85 0 1</diffuse>
+            <specular>0.15 0.15 0.05 1</specular>
+          </material>
+        </visual>
+      </link>
+      <link name="yellow_segment_116">
+        <pose>-4.716296 3.745604 0.0030 0 0 1.113562</pose>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.614118 0.0500 0.0040</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>1 0.85 0 1</ambient>
+            <diffuse>1 0.85 0 1</diffuse>
+            <specular>0.15 0.15 0.05 1</specular>
+          </material>
+        </visual>
+      </link>
+      <link name="yellow_segment_117">
+        <pose>-4.503503 4.112586 0.0030 0 0 0.883817</pose>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.269008 0.0500 0.0040</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>1 0.85 0 1</ambient>
+            <diffuse>1 0.85 0 1</diffuse>
+            <specular>0.15 0.15 0.05 1</specular>
+          </material>
+        </visual>
+      </link>
+      <link name="yellow_segment_118">
+        <pose>-4.308712 4.321915 0.0030 0 0 0.771595</pose>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.333762 0.0500 0.0040</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>1 0.85 0 1</ambient>
+            <diffuse>1 0.85 0 1</diffuse>
+            <specular>0.15 0.15 0.05 1</specular>
+          </material>
+        </visual>
+      </link>
+      <link name="yellow_segment_119">
+        <pose>-4.106861 4.504163 0.0030 0 0 0.681871</pose>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.240675 0.0500 0.0040</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>1 0.85 0 1</ambient>
+            <diffuse>1 0.85 0 1</diffuse>
+            <specular>0.15 0.15 0.05 1</specular>
+          </material>
+        </visual>
+      </link>
+      <link name="yellow_segment_120">
+        <pose>-3.930723 4.641447 0.0030 0 0 0.641833</pose>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.236053 0.0500 0.0040</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>1 0.85 0 1</ambient>
+            <diffuse>1 0.85 0 1</diffuse>
+            <specular>0.15 0.15 0.05 1</specular>
+          </material>
+        </visual>
+      </link>
+      <link name="yellow_segment_121">
+        <pose>-3.751340 4.769847 0.0030 0 0 0.600577</pose>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.235242 0.0500 0.0040</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>1 0.85 0 1</ambient>
+            <diffuse>1 0.85 0 1</diffuse>
+            <specular>0.15 0.15 0.05 1</specular>
+          </material>
+        </visual>
+      </link>
+      <link name="yellow_segment_122">
+        <pose>-3.575901 4.887247 0.0030 0 0 0.577920</pose>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.216978 0.0500 0.0040</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>1 0.85 0 1</ambient>
+            <diffuse>1 0.85 0 1</diffuse>
+            <specular>0.15 0.15 0.05 1</specular>
+          </material>
+        </visual>
+      </link>
+    </model>
+  </world>
+</sdf>

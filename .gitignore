@@ -22,12 +22,10 @@ __pycache__/
 
 # Local environment
 .env
-vcs_repos/
 
-# External repos (cloned locally, not tracked)
-roboracer_sim/
+# External repos not included in the project
 turtlebot3_autorace/
-deepracer-custom-tracks/
+deepracer-custom-tracks//
 
 # models: only vehicle and rrbot.xacro are tracked
 models/*
