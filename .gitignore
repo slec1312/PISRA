@@ -1,0 +1,39 @@
+# colcon workspace artifacts
+build/
+install/
+log/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Blender backups
+*.blend1
+*.blend2
+
+# Editors / OS
+.idea/
+*.swp
+*~
+.DS_Store
+
+# Local environment
+.env
+vcs_repos/
+
+# External repos (cloned locally, not tracked)
+roboracer_sim/
+turtlebot3_autorace/
+deepracer-custom-tracks/
+
+# models: only vehicle and rrbot.xacro are tracked
+models/*
+!models/vehicle/
+!models/rrbot.xacro
+
+# worlds: only .sdf files are tracked
+simple_example/worlds/*
+!simple_example/worlds/*.sdf
